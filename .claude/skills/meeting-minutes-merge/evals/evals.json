@@ -1,0 +1,54 @@
+{
+  "skill_name": "meeting-minutes-merge",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "회의록 합쳐줘",
+      "expected_output": "회의록_20260402_녹음전.md와 회의록_20260402_녹음대본.md를 자동 감지하여 meeting-minutes 템플릿에 맞는 회의록_20260402.md를 생성. 화자 매핑, 안건 분류, 개조식 어투 변환 포함.",
+      "files": [
+        "C:\\Users\\name\\Documents\\Obsidian Vault\\720_서울연구원\\722_2026_SM_서울연구원\\회의록\\회의록_20260402_녹음전.md",
+        "C:\\Users\\name\\Documents\\Obsidian Vault\\720_서울연구원\\722_2026_SM_서울연구원\\회의록\\회의록_20260402_녹음대본.md"
+      ],
+      "expectations": [
+        "Output file follows meeting-minutes template structure (frontmatter, Next Session Handoff, 개요, metadata table, agenda sections, 회의 요약, Action Items, 관련 문서, Release Notes)",
+        "Speaker mapping: 참석자 N replaced with real names (박은미, 최준영, 최수범, 유창재)",
+        "3-5 agenda items identified and titled in Korean",
+        "개조식 tone used consistently (~함, ~임, ~예정 endings)",
+        "회의 요약 has exactly 3 lines per agenda item (핵심+결정+후속)",
+        "Action Items table has named owners, not 참석자 N",
+        "No 'clovanote.naver.com' footer in output",
+        "Key numbers preserved accurately (29개, 58개, 180개, 2천만원)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "20260402 녹음 대본이랑 메모 합쳐서 회의록 만들어줘",
+      "expected_output": "Same as eval 1 but triggered by explicit date reference. Should produce identical quality output.",
+      "files": [
+        "C:\\Users\\name\\Documents\\Obsidian Vault\\720_서울연구원\\722_2026_SM_서울연구원\\회의록\\회의록_20260402_녹음전.md",
+        "C:\\Users\\name\\Documents\\Obsidian Vault\\720_서울연구원\\722_2026_SM_서울연구원\\회의록\\회의록_20260402_녹음대본.md"
+      ],
+      "expectations": [
+        "Output file follows meeting-minutes template structure",
+        "Speaker mapping completed with real names",
+        "개조식 tone used consistently",
+        "Action Items table has named owners",
+        "Previous meeting minutes (회의록_20260327.md) used as style reference"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "녹음전 메모만 있는데 회의록 만들어줘. 대본은 없어.",
+      "expected_output": "Detects missing transcript file, asks user whether to proceed with memo only, and if proceeding generates a partial meeting minutes with notes about missing transcript coverage.",
+      "files": [
+        "C:\\Users\\name\\Documents\\Obsidian Vault\\720_서울연구원\\722_2026_SM_서울연구원\\회의록\\회의록_20260402_녹음전.md"
+      ],
+      "expectations": [
+        "Detects missing 녹음대본 file and communicates this to user",
+        "Does not crash or produce empty output",
+        "If proceeding, still applies meeting-minutes template structure",
+        "Indicates which information is incomplete due to missing transcript"
+      ]
+    }
+  ]
+}

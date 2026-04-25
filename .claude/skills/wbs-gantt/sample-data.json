@@ -1,0 +1,88 @@
+{
+  "project": { "id": "sample", "name": "샘플: 웹사이트 리뉴얼" },
+  "projects": [{ "id": "sample", "name": "샘플: 웹사이트 리뉴얼" }],
+  "sections": [
+    { "id": "s1", "name": "기획", "color": "#5b9bd5", "order": 0, "isOpen": true },
+    { "id": "s2", "name": "디자인", "color": "#e07a8f", "order": 1, "isOpen": true },
+    { "id": "s3", "name": "개발", "color": "#70c1b3", "order": 2, "isOpen": true },
+    { "id": "s4", "name": "배포", "color": "#999999", "order": 3, "isOpen": true }
+  ],
+  "tasks": [
+    {
+      "id": "t1", "sectionId": "s1", "name": "요구사항 정리",
+      "assignee": "PM", "startDate": "2026-03-15", "endDate": "2026-03-25",
+      "status": "done", "phase": "1차", "order": 0, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t2", "sectionId": "s1", "name": "정보구조 설계",
+      "assignee": "기획", "startDate": "2026-03-20", "endDate": "2026-04-05",
+      "status": "done", "phase": "1차", "order": 1, "quickCheck": false,
+      "subtasks": [
+        { "text": "메뉴 구조 초안", "status": "done", "phase": "1차", "assignee": "기획" },
+        { "text": "메뉴 확정", "status": "done", "phase": "1차", "assignee": "기획" }
+      ],
+      "history": []
+    },
+    {
+      "id": "t3", "sectionId": "s1", "name": "콘텐츠 리서치",
+      "assignee": "기획", "startDate": "2026-03-10", "endDate": "2026-04-10",
+      "status": "in_progress", "phase": "1차", "order": 2, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t4", "sectionId": "s2", "name": "와이어프레임",
+      "assignee": "디자인", "startDate": "2026-04-01", "endDate": "2026-04-10",
+      "status": "done", "phase": "1차", "order": 0, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t5", "sectionId": "s2", "name": "비주얼 디자인",
+      "assignee": "디자인", "startDate": "2026-04-08", "endDate": "2026-04-22",
+      "status": "in_progress", "phase": "1차", "order": 1, "quickCheck": false,
+      "subtasks": [
+        { "text": "메인 페이지", "status": "done", "phase": "1차", "assignee": "디자인" },
+        { "text": "서브 페이지", "status": "in_progress", "phase": "1차", "assignee": "디자인" },
+        { "text": "모바일 반응형", "status": "planned", "phase": "1차", "assignee": "디자인" }
+      ],
+      "history": []
+    },
+    {
+      "id": "t6", "sectionId": "s3", "name": "프론트엔드 개발",
+      "assignee": "개발", "startDate": "2026-04-15", "endDate": "2026-05-10",
+      "status": "planned", "phase": "1차", "order": 0, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t7", "sectionId": "s3", "name": "백엔드 API",
+      "assignee": "개발", "startDate": "2026-04-15", "endDate": "2026-05-15",
+      "status": "in_progress", "phase": "1차", "order": 1, "quickCheck": false,
+      "subtasks": [
+        { "text": "인증/권한", "status": "done", "phase": "1차", "assignee": "개발" },
+        { "text": "콘텐츠 CRUD", "status": "in_progress", "phase": "1차", "assignee": "개발" },
+        { "text": "통계 엔드포인트", "status": "planned", "phase": "2차", "assignee": "개발" }
+      ],
+      "history": []
+    },
+    {
+      "id": "t8", "sectionId": "s3", "name": "통합 테스트",
+      "assignee": "QA", "startDate": "2026-05-11", "endDate": "2026-05-25",
+      "status": "planned", "phase": "2차", "order": 2, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t9", "sectionId": "s4", "name": "배포 준비",
+      "assignee": "개발", "startDate": "2026-05-20", "endDate": "2026-05-28",
+      "status": "planned", "phase": "1차", "order": 0, "quickCheck": false,
+      "subtasks": [], "history": []
+    },
+    {
+      "id": "t10", "sectionId": "s4", "name": "정식 배포",
+      "assignee": "PM", "startDate": "2026-05-28", "endDate": "2026-05-30",
+      "status": "planned", "phase": "1차", "order": 1, "quickCheck": true,
+      "subtasks": [], "history": []
+    }
+  ],
+  "rangeStart": "2026-03-10",
+  "rangeEnd": "2026-06-15"
+}

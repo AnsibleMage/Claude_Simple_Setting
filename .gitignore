@@ -1,0 +1,20 @@
+# Never commit secrets or runtime state to a public repo
+.credentials.json
+**/.credentials.json
+*.log
+.claude/statusline.log
+.claude/history.jsonl
+.claude/cache/
+.claude/downloads/
+.claude/paste-cache/
+.claude/projects/
+.claude/sessions/
+.claude/session-env/
+.claude/shell-snapshots/
+.claude/backups/
+.claude/mcp-needs-auth-cache.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
